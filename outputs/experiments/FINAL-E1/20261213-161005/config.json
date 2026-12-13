@@ -1,0 +1,31 @@
+{
+  "exp_id": "FINAL-E1",
+  "kind": "phase7-frozen-eval",
+  "created": "20261213-161005",
+  "frozen_config_sha16": "dfa379d7d2a4a9d3",
+  "pipeline": {
+    "status": "FROZEN",
+    "detector": {
+      "weights": "models/pretrained/yolo26s.pt",
+      "imgsz": 640,
+      "nms_iou": 0.5,
+      "decision_conf": 0.25,
+      "person_class_id": 0
+    },
+    "counting": {
+      "hip_frac": 0.65,
+      "confirm_s": 0.5,
+      "release_s": 2.0,
+      "max_aspect": 2.4,
+      "require_still": false,
+      "dwell_s": 1.0,
+      "max_move_h": 0.25
+    },
+    "camera_check": {
+      "max_shift_px": 12
+    }
+  },
+  "weights_sha16": "646f8bc3fe0a6568",
+  "protocol": "docs/PHASE7_PROTOCOL.md",
+  "status": "preliminary; all labelled data exposed (docs/DATA_EXPOSURE.md)"
+}

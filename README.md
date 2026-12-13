@@ -17,6 +17,16 @@ COMP6826001 Deep Learning, final project. Prototype; results are preliminary (se
 - The data are one cafe clip (pilot, real time), one restaurant clip (time-lapse, held-out scene) and one unlabeled office clip. A confirmatory result needs the author's own recordings with human-verified labels, evaluated once with the frozen configuration. That is the main remaining work.
 - Negative results are kept in the ledger and summarised below.
 
+## Data
+| Scene | Clip type | Role | Occupancy labels (AI-draft) | Used for |
+|---|---|---|---|---|
+| Pilot cafe (`test_image_3`) | real time, 601 frames | development + pilot evaluation | **34 labelled frames**, 510 seat-rows (15 regions incl. 2 labelled-empty controls): 21 train, 4 val, 7 test, **2 gap frames** kept out of every split to avoid temporal leakage | rules, thresholds, pseudo-label training frames |
+| Restaurant (Mixkit 4385) | time-lapse | held-out scene | **54 labelled frames**, 594 seat-rows (12 marked NA = not visible) | held-out evaluation (exposed) |
+| Office (Mixkit 914) | office | detector-only | **no occupancy labels** | only person-box pseudo-labels from the YOLO26x teacher (99 frames), used for detector fine-tuning; not ground truth, not human-verified |
+
+Total occupancy ground truth: **88 labelled frames** (34 + 54) from two scenes. Pseudo-labels (boxes) are a different thing from the occupancy labels: they say where people are, not which seat is occupied, and they come from a model, not a person.
+Phase 7 on the pilot uses the 32 frames that belong to a split (the 2 gap frames are excluded there); Phase 8 uses all 34.
+
 ## How it works
 ```
 video -> frames -> YOLO26s person boxes (conf >= 0.25, NMS IoU 0.5)
@@ -50,7 +60,7 @@ Paired bootstrap over frames, F1 difference (95% interval): fine-tuned s minus p
 ### 2. Frozen pipeline vs a naive baseline (Phase 7, preliminary)
 Baseline = YOLO26n, no posture cue, raw counts. Frozen pipeline = [`configs/pipeline_frozen.yaml`](configs/pipeline_frozen.yaml).
 
-| Pipeline (pilot, 34 frames) | Precision | Recall | F1 | FPR | Aisle control FP | Standing control FP |
+| Pipeline (pilot, 32 frames) | Precision | Recall | F1 | FPR | Aisle control FP | Standing control FP |
 |---|---|---|---|---|---|---|
 | frozen (s) | 0.994 | 0.772 | 0.869 | 0.005 | 0.000 | 0.000 |
 | baseline (n) | 0.959 | 0.732 | 0.830 | 0.036 | 0.438 | 1.000 |
@@ -64,7 +74,7 @@ Pilot seat F1, frozen minus baseline: **+0.031 [-0.011, +0.077]** (interval incl
 | baseline (n, raw) | 0.737 | 0.314 | -0.083 | 0.917 |
 
 Restaurant exact-count accuracy, frozen smoothed minus baseline raw: **+0.000 [-0.096, +0.102]** (no difference). On this time-lapse clip the 2-second release hold increases over-counting (bias +0.25).
-Detector-only speed on 2 CPU threads: frozen 5.7 frames/s, baseline 14.5 frames/s.
+Detector-only speed on 2 CPU threads: frozen 7.8 frames/s, baseline 17.2 frames/s.
 
 ### 3. Passers-by and standing people (lecturer request 1)
 - A **motion ("settled") filter** was built and tested: it did **not** work. In the real-time pilot clip, people in the aisle and standing controls are as still as seated guests (median 1-second hip movement 0.02 vs 0.04 box-heights), so stillness cannot separate them; recall dropped 15-19 points while false positives barely moved. On the time-lapse restaurant clip it removed almost every true seated person. It stays in the code but is **off** (OCC-E8).
@@ -190,7 +200,7 @@ Run the tests: `for t in tests/test_*.py; do python $t; done`.
 - A person who is seated for less than the confirm time is not counted; the release hold over-counts for ~2 s after someone leaves.
 - Free seats = capacity - people counted; not per-chair, and capacity is entered by hand.
 - The time-lapse restaurant clip gives no real-time delay claim.
-- CPU speed of YOLO26s is about 5.7 frames/s; real-time use needs a GPU or the nano model.
+- CPU speed of YOLO26s is about 7.8 frames/s; real-time use needs a GPU or the nano model.
 
 ## Roadmap
 1. Record the author's own real-time videos (protocol in the docs) and verify labels by hand (CVAT).

@@ -133,7 +133,7 @@ Protocol and exposure register written before running: `docs/PHASE7_PROTOCOL.md`
 Pilot GT frames <= 434, seat rule R4, conf 0.25: YOLO26n F1 0.815 / recall 0.714 / FPR 0.045; **YOLO26s F1 0.875** / 0.786 / 0.013. CPU speed (warm, 60 frames): n 15 fps, s 5.0-6.5 fps. Pre-declared rule (s if F1 >= n - 0.02 and >= 5 fps) selected **YOLO26s**; speed is borderline. Disclosed: the s-over-n result on the restaurant was already known.
 
 ### FINAL-E1 - frozen pipeline evaluation (notebook 09; preliminary, all data exposed, AI-draft labels)
-- **Pilot seat level (34 frames, 416 seat-rows):** frozen F1 0.869 (dev 0.872, exposed test 0.860) vs baseline YOLO26n/no posture 0.830 (dev 0.810, exposed test 0.899). Paired bootstrap of the difference: +0.031, 95% [-0.011, +0.077] -> **not demonstrated**. On the 7 exposed test frames the baseline was higher (0.899 vs 0.860; 91 rows, weak evidence).
+- **Pilot seat level (32 split frames, 416 seat-rows; the 2 gap frames 374 and 449 are in no split and are excluded here; an earlier run labelled this '34 frames', corrected 2026-12-13, numbers unchanged):** frozen F1 0.869 (dev 0.872, exposed test 0.860) vs baseline YOLO26n/no posture 0.830 (dev 0.810, exposed test 0.899). Paired bootstrap of the difference: +0.031, 95% [-0.011, +0.077] -> **not demonstrated**. On the 7 exposed test frames the baseline was higher (0.899 vs 0.860; 91 rows, weak evidence).
 - **Passers-by controls (pilot):** frozen aisle FP 0.000 / stand FP 0.000; baseline 0.438 / 1.000. Caveat: the posture threshold was chosen on the same scene's dev frames, so this is a development result.
 - **Restaurant table level (T2-T4, 156 table-frames):** frozen smoothed exact 0.744 / MAE 0.314 / bias +0.250 / free-table acc 0.795; frozen raw 0.731 / 0.333 / +0.013 / 0.891; baseline raw 0.737 / 0.314 / -0.083 / 0.917. Difference frozen-smoothed minus baseline-raw: 0.000, 95% [-0.096, +0.102] (54 frames) -> **no difference**. Smoothing made over-counting worse here (time-lapse clip: 2 s hold is long).
 - Speed (detector only, 2 CPU threads): frozen 5.7 fps, baseline 14.5 fps.
@@ -149,3 +149,6 @@ Pilot GT frames <= 434, seat rule R4, conf 0.25: YOLO26n F1 0.815 / recall 0.714
 
 ### What remains for a confirmatory claim
 The student's own real-time recordings with human-verified labels, evaluated once with this frozen config; corrected zones/capacities; Phase 11 report.
+
+
+**Correction (2026-12-13):** FINAL-E1 first labelled its pilot row 'all 34 frames' although the code used the 32 frames that belong to a split (416 rows = 32 x 13 seats). The run was repeated with the correct label; every number is identical (old run marked SUPERSEDED in the experiment ledger). FINAL-E2 (Phase 8) really uses all 34 pilot frames (442 seat-rows). The office clip has no occupancy labels; its 99 training frames carry teacher pseudo-label boxes only.

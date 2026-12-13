@@ -24,3 +24,6 @@ Video + zones (+ capacities) -> counts per table -> free seats per table and tot
 
 ## What would still be needed for a confirmatory result
 The student's own recordings with human-verified labels, evaluated once.
+
+## Deviation noted after the run
+The protocol said 'pilot (34 GT frames)'. Phase 7 actually evaluated the 32 GT frames that belong to a split (21 train, 4 val, 7 test); the 2 gap frames (374, 449) are in no split and were excluded by construction. Phase 8 uses all 34. Results are unchanged by the label correction.
