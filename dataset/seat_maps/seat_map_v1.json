@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "video": "dataset/videos/test_image_3.mp4",
+    "frame_size": [
+      1920,
+      1080
+    ],
+    "drafted_on_frame": 100,
+    "status": "DRAFT - needs human validation",
+    "saved_at": "2026-11-30T00:30:17"
+  },
+  "seats": {
+    "S01": {
+      "poly": [
+        [
+          50,
+          560
+        ],
+        [
+          360,
+          560
+        ],
+        [
+          390,
+          800
+        ],
+        [
+          40,
+          800
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "grey sofa chair, yellow-cap man"
+    },
+    "S02": {
+      "poly": [
+        [
+          0,
+          790
+        ],
+        [
+          330,
+          775
+        ],
+        [
+          375,
+          1000
+        ],
+        [
+          0,
+          1000
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "front-left grey armchair"
+    },
+    "S03": {
+      "poly": [
+        [
+          405,
+          735
+        ],
+        [
+          700,
+          725
+        ],
+        [
+          720,
+          990
+        ],
+        [
+          420,
+          990
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "front-centre grey armchair, waiter adjacent"
+    },
+    "S04": {
+      "poly": [
+        [
+          362,
+          465
+        ],
+        [
+          548,
+          465
+        ],
+        [
+          555,
+          600
+        ],
+        [
+          362,
+          600
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "grey chair behind left table"
+    },
+    "S05": {
+      "poly": [
+        [
+          150,
+          482
+        ],
+        [
+          335,
+          482
+        ],
+        [
+          335,
+          585
+        ],
+        [
+          150,
+          585
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "grey chair behind S01 occupant's head"
+    },
+    "S06": {
+      "poly": [
+        [
+          990,
+          450
+        ],
+        [
+          1195,
+          450
+        ],
+        [
+          1225,
+          720
+        ],
+        [
+          985,
+          720
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "chair of teal-shirt man"
+    },
+    "S07": {
+      "poly": [
+        [
+          1345,
+          400
+        ],
+        [
+          1530,
+          400
+        ],
+        [
+          1545,
+          680
+        ],
+        [
+          1340,
+          680
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "chair of pink-shirt woman"
+    },
+    "S08": {
+      "poly": [
+        [
+          1605,
+          430
+        ],
+        [
+          1790,
+          430
+        ],
+        [
+          1790,
+          640
+        ],
+        [
+          1605,
+          640
+        ]
+      ],
+      "type": "seat",
+      "zone": "foreground",
+      "note": "empty chair, right table"
+    },
+    "S09": {
+      "poly": [
+        [
+          1500,
+          320
+        ],
+        [
+          1630,
+          320
+        ],
+        [
+          1630,
+          465
+        ],
+        [
+          1500,
+          465
+        ]
+      ],
+      "type": "seat",
+      "zone": "midground",
+      "note": "purple-shirt man, lower body hidden"
+    },
+    "S10": {
+      "poly": [
+        [
+          1090,
+          300
+        ],
+        [
+          1200,
+          300
+        ],
+        [
+          1210,
+          440
+        ],
+        [
+          1090,
+          440
+        ]
+      ],
+      "type": "seat",
+      "zone": "midground",
+      "note": "empty chair behind S06"
+    },
+    "M1": {
+      "poly": [
+        [
+          730,
+          230
+        ],
+        [
+          850,
+          230
+        ],
+        [
+          850,
+          360
+        ],
+        [
+          730,
+          360
+        ]
+      ],
+      "type": "seat",
+      "zone": "midground",
+      "note": "black-shirt man, waiter's head in front"
+    },
+    "M2": {
+      "poly": [
+        [
+          800,
+          195
+        ],
+        [
+          865,
+          195
+        ],
+        [
+          865,
+          295
+        ],
+        [
+          800,
+          295
+        ]
+      ],
+      "type": "seat",
+      "zone": "midground",
+      "note": "blue-shirt man"
+    },
+    "M3": {
+      "poly": [
+        [
+          900,
+          250
+        ],
+        [
+          985,
+          250
+        ],
+        [
+          985,
+          345
+        ],
+        [
+          900,
+          345
+        ]
+      ],
+      "type": "seat",
+      "zone": "midground",
+      "note": "white-top woman"
+    },
+    "CTRL_AISLE": {
+      "poly": [
+        [
+          490,
+          250
+        ],
+        [
+          640,
+          250
+        ],
+        [
+          650,
+          400
+        ],
+        [
+          490,
+          400
+        ]
+      ],
+      "type": "control",
+      "zone": "midground",
+      "note": "walkway; nobody can sit here"
+    },
+    "CTRL_STAND": {
+      "poly": [
+        [
+          680,
+          560
+        ],
+        [
+          830,
+          560
+        ],
+        [
+          830,
+          940
+        ],
+        [
+          680,
+          940
+        ]
+      ],
+      "type": "control",
+      "zone": "foreground",
+      "note": "waiter's standing spot; no seat"
+    }
+  }
+}

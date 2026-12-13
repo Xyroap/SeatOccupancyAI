@@ -1,0 +1,28 @@
+{
+  "table_count_eval": {
+    "zone raw": {
+      "n": 156,
+      "exact": 0.7371794871794872,
+      "mae": 0.3141025641025641,
+      "bias": -0.08333333333333333,
+      "free_table_acc": 0.9166666666666666
+    },
+    "zone smoothed": {
+      "n": 156,
+      "exact": 0.6923076923076923,
+      "mae": 0.3717948717948718,
+      "bias": 0.1794871794871795,
+      "free_table_acc": 0.8012820512820513
+    },
+    "seat-sum (E6 hysteresis)": {
+      "n": 156,
+      "exact": 0.8333333333333334,
+      "mae": 0.2948717948717949,
+      "bias": -0.02564102564102564,
+      "free_table_acc": 0.9423076923076923
+    }
+  },
+  "n_table_frames": 156,
+  "smoothed_over_capacity": 0,
+  "label_status": "draft zones, draft seat-derived truth capped at labelled capacity per table, time-lapse clip"
+}

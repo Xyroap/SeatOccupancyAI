@@ -1,0 +1,363 @@
+{
+  "selected_tau": {
+    "nano640|assign=False": 0.0,
+    "nano640|assign=True": 0.0,
+    "teacher1280|assign=False": 0.0,
+    "teacher1280|assign=True": 0.0
+  },
+  "results": [
+    {
+      "detector": "nano640",
+      "set": "pilot_train",
+      "method": "E0 baseline (hip inside)",
+      "n": 315,
+      "precision": 0.7050359712230215,
+      "recall": 0.6666666666666666,
+      "f1": 0.6853146853146853,
+      "fpr": 0.24404761904761904
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_train",
+      "method": "E1 soft hip",
+      "n": 315,
+      "precision": 0.7050359712230215,
+      "recall": 0.6666666666666666,
+      "f1": 0.6853146853146853,
+      "fpr": 0.24404761904761904
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_train",
+      "method": "E2 soft hip + one-to-one",
+      "n": 315,
+      "precision": 0.6917293233082706,
+      "recall": 0.6258503401360545,
+      "f1": 0.6571428571428571,
+      "fpr": 0.24404761904761904
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_train",
+      "method": "E3 learned (LR)",
+      "n": 315,
+      "precision": 0.9185185185185185,
+      "recall": 0.8435374149659864,
+      "f1": 0.8794326241134752,
+      "fpr": 0.06547619047619048
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_val",
+      "method": "E0 baseline (hip inside)",
+      "n": 60,
+      "precision": 0.8387096774193549,
+      "recall": 0.9285714285714286,
+      "f1": 0.8813559322033899,
+      "fpr": 0.15625
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_val",
+      "method": "E1 soft hip",
+      "n": 60,
+      "precision": 0.8387096774193549,
+      "recall": 0.9285714285714286,
+      "f1": 0.8813559322033899,
+      "fpr": 0.15625
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_val",
+      "method": "E2 soft hip + one-to-one",
+      "n": 60,
+      "precision": 0.8148148148148148,
+      "recall": 0.7857142857142857,
+      "f1": 0.7999999999999999,
+      "fpr": 0.15625
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_val",
+      "method": "E3 learned (LR)",
+      "n": 60,
+      "precision": 0.9565217391304348,
+      "recall": 0.7857142857142857,
+      "f1": 0.8627450980392156,
+      "fpr": 0.03125
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_test",
+      "method": "E0 baseline (hip inside)",
+      "n": 105,
+      "precision": 0.851063829787234,
+      "recall": 0.8163265306122449,
+      "f1": 0.8333333333333334,
+      "fpr": 0.125
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_test",
+      "method": "E1 soft hip",
+      "n": 105,
+      "precision": 0.851063829787234,
+      "recall": 0.8163265306122449,
+      "f1": 0.8333333333333334,
+      "fpr": 0.125
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_test",
+      "method": "E2 soft hip + one-to-one",
+      "n": 105,
+      "precision": 0.8333333333333334,
+      "recall": 0.7142857142857143,
+      "f1": 0.7692307692307692,
+      "fpr": 0.125
+    },
+    {
+      "detector": "nano640",
+      "set": "pilot_test",
+      "method": "E3 learned (LR)",
+      "n": 105,
+      "precision": 0.8222222222222222,
+      "recall": 0.7551020408163265,
+      "f1": 0.7872340425531914,
+      "fpr": 0.14285714285714285
+    },
+    {
+      "detector": "nano640",
+      "set": "restaurant (held-out)",
+      "method": "E0 baseline (hip inside)",
+      "n": 582,
+      "precision": 0.8604651162790697,
+      "recall": 0.5260663507109005,
+      "f1": 0.6529411764705882,
+      "fpr": 0.04851752021563342
+    },
+    {
+      "detector": "nano640",
+      "set": "restaurant (held-out)",
+      "method": "E1 soft hip",
+      "n": 582,
+      "precision": 0.8604651162790697,
+      "recall": 0.5260663507109005,
+      "f1": 0.6529411764705882,
+      "fpr": 0.04851752021563342
+    },
+    {
+      "detector": "nano640",
+      "set": "restaurant (held-out)",
+      "method": "E2 soft hip + one-to-one",
+      "n": 582,
+      "precision": 0.8604651162790697,
+      "recall": 0.5260663507109005,
+      "f1": 0.6529411764705882,
+      "fpr": 0.04851752021563342
+    },
+    {
+      "detector": "nano640",
+      "set": "restaurant (held-out)",
+      "method": "E3 learned (LR)",
+      "n": 582,
+      "precision": 0.0743801652892562,
+      "recall": 0.08530805687203792,
+      "f1": 0.07947019867549668,
+      "fpr": 0.6037735849056604
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_train",
+      "method": "E0 baseline (hip inside)",
+      "n": 315,
+      "precision": 0.7912087912087912,
+      "recall": 0.9795918367346939,
+      "f1": 0.8753799392097263,
+      "fpr": 0.2261904761904762
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_train",
+      "method": "E1 soft hip",
+      "n": 315,
+      "precision": 0.7912087912087912,
+      "recall": 0.9795918367346939,
+      "f1": 0.8753799392097263,
+      "fpr": 0.2261904761904762
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_train",
+      "method": "E2 soft hip + one-to-one",
+      "n": 315,
+      "precision": 0.7912087912087912,
+      "recall": 0.9795918367346939,
+      "f1": 0.8753799392097263,
+      "fpr": 0.2261904761904762
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_train",
+      "method": "E3 learned (LR)",
+      "n": 315,
+      "precision": 1.0,
+      "recall": 0.9795918367346939,
+      "f1": 0.9896907216494846,
+      "fpr": 0.0
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_val",
+      "method": "E0 baseline (hip inside)",
+      "n": 60,
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1": 0.7999999999999999,
+      "fpr": 0.25
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_val",
+      "method": "E1 soft hip",
+      "n": 60,
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1": 0.7999999999999999,
+      "fpr": 0.25
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_val",
+      "method": "E2 soft hip + one-to-one",
+      "n": 60,
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1": 0.7999999999999999,
+      "fpr": 0.25
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_val",
+      "method": "E3 learned (LR)",
+      "n": 60,
+      "precision": 1.0,
+      "recall": 0.8214285714285714,
+      "f1": 0.9019607843137255,
+      "fpr": 0.0
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_test",
+      "method": "E0 baseline (hip inside)",
+      "n": 105,
+      "precision": 0.8431372549019608,
+      "recall": 0.8775510204081632,
+      "f1": 0.86,
+      "fpr": 0.14285714285714285
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_test",
+      "method": "E1 soft hip",
+      "n": 105,
+      "precision": 0.8431372549019608,
+      "recall": 0.8775510204081632,
+      "f1": 0.86,
+      "fpr": 0.14285714285714285
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_test",
+      "method": "E2 soft hip + one-to-one",
+      "n": 105,
+      "precision": 0.8431372549019608,
+      "recall": 0.8775510204081632,
+      "f1": 0.86,
+      "fpr": 0.14285714285714285
+    },
+    {
+      "detector": "teacher1280",
+      "set": "pilot_test",
+      "method": "E3 learned (LR)",
+      "n": 105,
+      "precision": 1.0,
+      "recall": 0.8775510204081632,
+      "f1": 0.9347826086956522,
+      "fpr": 0.0
+    },
+    {
+      "detector": "teacher1280",
+      "set": "restaurant (held-out)",
+      "method": "E0 baseline (hip inside)",
+      "n": 582,
+      "precision": 0.8705882352941177,
+      "recall": 0.7014218009478673,
+      "f1": 0.7769028871391076,
+      "fpr": 0.05929919137466307
+    },
+    {
+      "detector": "teacher1280",
+      "set": "restaurant (held-out)",
+      "method": "E1 soft hip",
+      "n": 582,
+      "precision": 0.8705882352941177,
+      "recall": 0.7014218009478673,
+      "f1": 0.7769028871391076,
+      "fpr": 0.05929919137466307
+    },
+    {
+      "detector": "teacher1280",
+      "set": "restaurant (held-out)",
+      "method": "E2 soft hip + one-to-one",
+      "n": 582,
+      "precision": 0.8705882352941177,
+      "recall": 0.7014218009478673,
+      "f1": 0.7769028871391076,
+      "fpr": 0.05929919137466307
+    },
+    {
+      "detector": "teacher1280",
+      "set": "restaurant (held-out)",
+      "method": "E3 learned (LR)",
+      "n": 582,
+      "precision": 0.29411764705882354,
+      "recall": 0.023696682464454975,
+      "f1": 0.043859649122807015,
+      "fpr": 0.03234501347708895
+    }
+  ],
+  "bootstrap_f1_diff_vs_E0_restaurant": {
+    "nano640|E1 soft hip": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nano640|E2 soft hip + one-to-one": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nano640|E3 learned (LR)": [
+      -0.6532586876591722,
+      -0.5730402447378711,
+      -0.4932580625427051
+    ],
+    "teacher1280|E1 soft hip": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "teacher1280|E2 soft hip + one-to-one": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "teacher1280|E3 learned (LR)": [
+      -0.7858023135506988,
+      -0.7340281358007408,
+      -0.666430601979094
+    ]
+  },
+  "label_status": "GT and polygons are AI drafts; restaurant is time-lapse; 54 correlated frames; pilot has no real transitions"
+}

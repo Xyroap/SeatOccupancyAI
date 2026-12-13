@@ -1,0 +1,9 @@
+{
+ "teacher": "yolo26x.pt",
+ "teacher_sha256_16": "9fdd44a31c504547",
+ "imgsz": 1280,
+ "teacher_conf": 0.5,
+ "step_pilot": 3,
+ "step_office": 5,
+ "label_status": "PSEUDO-LABELS from teacher, not human-verified"
+}

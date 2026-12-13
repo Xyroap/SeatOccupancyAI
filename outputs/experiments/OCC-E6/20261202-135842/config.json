@@ -1,0 +1,10 @@
+{
+  "exp_id": "OCC-E6",
+  "kind": "temporal-state",
+  "created": "20261202-135842",
+  "confirm_s": 0.5,
+  "release_s": 2.0,
+  "evidence": "hip point inside polygon (E0), conf 0.25",
+  "hold": "person box overlaps polygon without hip evidence",
+  "detector": "yolo26n@640"
+}

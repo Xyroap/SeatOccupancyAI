@@ -1,0 +1,19 @@
+# Videos: third-party footage (Mixkit licence, a Shutterstock-watermarked screen recording) and possibly people's faces. Not redistributed.
+dataset/videos/*
+!dataset/videos/README.md
+# Frames cut from those videos (pseudo-label training set) and the app's rendered outputs
+dataset/yolo_pseudo/train/images/
+dataset/yolo_pseudo/val/images/
+outputs/**/*.mp4
+outputs/**/*.avi
+# Model weights: downloaded by Ultralytics / produced by training (see README)
+*.pt
+*.onnx
+outputs/experiments/*/train/
+outputs/experiments/*/*/train/
+# Python / Jupyter / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env

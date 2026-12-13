@@ -1,0 +1,344 @@
+{
+  "defaults": {
+    "confirm_s": 0.5,
+    "release_s": 2.0
+  },
+  "pilot_sweep": [
+    {
+      "confirm": 0.0,
+      "release": 0.0,
+      "hold": false,
+      "toggles": 164
+    },
+    {
+      "confirm": 0.0,
+      "release": 0.0,
+      "hold": true,
+      "toggles": 24
+    },
+    {
+      "confirm": 0.0,
+      "release": 0.5,
+      "hold": false,
+      "toggles": 43
+    },
+    {
+      "confirm": 0.0,
+      "release": 0.5,
+      "hold": true,
+      "toggles": 10
+    },
+    {
+      "confirm": 0.0,
+      "release": 1.0,
+      "hold": false,
+      "toggles": 30
+    },
+    {
+      "confirm": 0.0,
+      "release": 1.0,
+      "hold": true,
+      "toggles": 10
+    },
+    {
+      "confirm": 0.0,
+      "release": 2.0,
+      "hold": false,
+      "toggles": 14
+    },
+    {
+      "confirm": 0.0,
+      "release": 2.0,
+      "hold": true,
+      "toggles": 10
+    },
+    {
+      "confirm": 0.0,
+      "release": 3.0,
+      "hold": false,
+      "toggles": 10
+    },
+    {
+      "confirm": 0.0,
+      "release": 3.0,
+      "hold": true,
+      "toggles": 8
+    },
+    {
+      "confirm": 0.25,
+      "release": 0.0,
+      "hold": false,
+      "toggles": 62
+    },
+    {
+      "confirm": 0.25,
+      "release": 0.0,
+      "hold": true,
+      "toggles": 11
+    },
+    {
+      "confirm": 0.25,
+      "release": 0.5,
+      "hold": false,
+      "toggles": 28
+    },
+    {
+      "confirm": 0.25,
+      "release": 0.5,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.25,
+      "release": 1.0,
+      "hold": false,
+      "toggles": 26
+    },
+    {
+      "confirm": 0.25,
+      "release": 1.0,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.25,
+      "release": 2.0,
+      "hold": false,
+      "toggles": 10
+    },
+    {
+      "confirm": 0.25,
+      "release": 2.0,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.25,
+      "release": 3.0,
+      "hold": false,
+      "toggles": 8
+    },
+    {
+      "confirm": 0.25,
+      "release": 3.0,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.5,
+      "release": 0.0,
+      "hold": false,
+      "toggles": 32
+    },
+    {
+      "confirm": 0.5,
+      "release": 0.0,
+      "hold": true,
+      "toggles": 11
+    },
+    {
+      "confirm": 0.5,
+      "release": 0.5,
+      "hold": false,
+      "toggles": 14
+    },
+    {
+      "confirm": 0.5,
+      "release": 0.5,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.5,
+      "release": 1.0,
+      "hold": false,
+      "toggles": 12
+    },
+    {
+      "confirm": 0.5,
+      "release": 1.0,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.5,
+      "release": 2.0,
+      "hold": false,
+      "toggles": 8
+    },
+    {
+      "confirm": 0.5,
+      "release": 2.0,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 0.5,
+      "release": 3.0,
+      "hold": false,
+      "toggles": 7
+    },
+    {
+      "confirm": 0.5,
+      "release": 3.0,
+      "hold": true,
+      "toggles": 6
+    },
+    {
+      "confirm": 1.0,
+      "release": 0.0,
+      "hold": false,
+      "toggles": 10
+    },
+    {
+      "confirm": 1.0,
+      "release": 0.0,
+      "hold": true,
+      "toggles": 2
+    },
+    {
+      "confirm": 1.0,
+      "release": 0.5,
+      "hold": false,
+      "toggles": 6
+    },
+    {
+      "confirm": 1.0,
+      "release": 0.5,
+      "hold": true,
+      "toggles": 2
+    },
+    {
+      "confirm": 1.0,
+      "release": 1.0,
+      "hold": false,
+      "toggles": 5
+    },
+    {
+      "confirm": 1.0,
+      "release": 1.0,
+      "hold": true,
+      "toggles": 2
+    },
+    {
+      "confirm": 1.0,
+      "release": 2.0,
+      "hold": false,
+      "toggles": 3
+    },
+    {
+      "confirm": 1.0,
+      "release": 2.0,
+      "hold": true,
+      "toggles": 2
+    },
+    {
+      "confirm": 1.0,
+      "release": 3.0,
+      "hold": false,
+      "toggles": 2
+    },
+    {
+      "confirm": 1.0,
+      "release": 3.0,
+      "hold": true,
+      "toggles": 2
+    }
+  ],
+  "restaurant_transitions": [
+    {
+      "seat": "R02",
+      "GT change": "leave",
+      "GT window (frames)": "147-150",
+      "raw (E0): flip frame": 137,
+      "hysteresis + hold: flip frame": NaN
+    },
+    {
+      "seat": "R03",
+      "GT change": "leave",
+      "GT window (frames)": "64-68",
+      "raw (E0): flip frame": 63,
+      "hysteresis + hold: flip frame": NaN
+    },
+    {
+      "seat": "R03",
+      "GT change": "sit_down",
+      "GT window (frames)": "79-83",
+      "raw (E0): flip frame": 78,
+      "hysteresis + hold: flip frame": NaN
+    },
+    {
+      "seat": "R04",
+      "GT change": "sit_down",
+      "GT window (frames)": "208-236",
+      "raw (E0): flip frame": 219,
+      "hysteresis + hold: flip frame": NaN
+    },
+    {
+      "seat": "R05",
+      "GT change": "sit_down",
+      "GT window (frames)": "208-236",
+      "raw (E0): flip frame": 212,
+      "hysteresis + hold: flip frame": 235.0
+    },
+    {
+      "seat": "R06",
+      "GT change": "leave",
+      "GT window (frames)": "156-160",
+      "raw (E0): flip frame": 147,
+      "hysteresis + hold: flip frame": 208.0
+    },
+    {
+      "seat": "R07",
+      "GT change": "leave",
+      "GT window (frames)": "64-68",
+      "raw (E0): flip frame": 58,
+      "hysteresis + hold: flip frame": NaN
+    },
+    {
+      "seat": "R07",
+      "GT change": "sit_down",
+      "GT window (frames)": "79-83",
+      "raw (E0): flip frame": 79,
+      "hysteresis + hold: flip frame": NaN
+    },
+    {
+      "seat": "R08",
+      "GT change": "sit_down",
+      "GT window (frames)": "216-220",
+      "raw (E0): flip frame": 211,
+      "hysteresis + hold: flip frame": 271.0
+    },
+    {
+      "seat": "R09",
+      "GT change": "sit_down",
+      "GT window (frames)": "224-228",
+      "raw (E0): flip frame": 213,
+      "hysteresis + hold: flip frame": 256.0
+    }
+  ],
+  "table_eval": {
+    "raw (E0)": {
+      "n": 258,
+      "exact": 0.686046511627907,
+      "mae": 0.3953488372093023,
+      "bias": -0.3488372093023256,
+      "free_table_acc": 0.8837209302325582
+    },
+    "hysteresis": {
+      "n": 258,
+      "exact": 0.8798449612403101,
+      "mae": 0.17829457364341086,
+      "bias": -0.015503875968992248,
+      "free_table_acc": 0.9418604651162791
+    },
+    "hysteresis + hold": {
+      "n": 258,
+      "exact": 0.8604651162790697,
+      "mae": 0.2054263565891473,
+      "bias": 0.011627906976744186,
+      "free_table_acc": 0.9224806201550387
+    }
+  },
+  "label_status": "draft GT/polygons/table ids; restaurant is time-lapse (clip seconds); pilot has no transitions"
+}

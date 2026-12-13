@@ -1,0 +1,108 @@
+{
+  "pilot_seat_level": [
+    {
+      "pipeline": "frozen (s)",
+      "frames": "dev frames (train+val)",
+      "n_rows": 325,
+      "precision": 0.9927,
+      "recall": 0.7771,
+      "f1": 0.8718,
+      "fpr": 0.0067,
+      "aisle FP": 0.0,
+      "stand FP": 0.0
+    },
+    {
+      "pipeline": "frozen (s)",
+      "frames": "exposed test frames",
+      "n_rows": 91,
+      "precision": 1.0,
+      "recall": 0.7551,
+      "f1": 0.8605,
+      "fpr": 0.0,
+      "aisle FP": 0.0,
+      "stand FP": 0.0
+    },
+    {
+      "pipeline": "frozen (s)",
+      "frames": "all 34 frames",
+      "n_rows": 416,
+      "precision": 0.9943,
+      "recall": 0.7723,
+      "f1": 0.8693,
+      "fpr": 0.0052,
+      "aisle FP": 0.0,
+      "stand FP": 0.0
+    },
+    {
+      "pipeline": "baseline (n)",
+      "frames": "dev frames (train+val)",
+      "n_rows": 325,
+      "precision": 0.9466,
+      "recall": 0.7086,
+      "f1": 0.8105,
+      "fpr": 0.0467,
+      "aisle FP": 0.56,
+      "stand FP": 1.0
+    },
+    {
+      "pipeline": "baseline (n)",
+      "frames": "exposed test frames",
+      "n_rows": 91,
+      "precision": 1.0,
+      "recall": 0.8163,
+      "f1": 0.8989,
+      "fpr": 0.0,
+      "aisle FP": 0.0,
+      "stand FP": 1.0
+    },
+    {
+      "pipeline": "baseline (n)",
+      "frames": "all 34 frames",
+      "n_rows": 416,
+      "precision": 0.9591,
+      "recall": 0.7321,
+      "f1": 0.8304,
+      "fpr": 0.0365,
+      "aisle FP": 0.4375,
+      "stand FP": 1.0
+    }
+  ],
+  "pilot_f1_diff_frozen_minus_baseline_ci95": [
+    -0.01104087580469336,
+    0.0313318030904296,
+    0.07655481357529302
+  ],
+  "restaurant_table_level": {
+    "frozen (s, posture, smoothed)": {
+      "n": 156.0,
+      "exact": 0.7436,
+      "mae": 0.3141,
+      "bias": 0.25,
+      "free_table_acc": 0.7949
+    },
+    "frozen raw (no smoothing)": {
+      "n": 156.0,
+      "exact": 0.7308,
+      "mae": 0.3333,
+      "bias": 0.0128,
+      "free_table_acc": 0.891
+    },
+    "baseline (n, raw)": {
+      "n": 156.0,
+      "exact": 0.7372,
+      "mae": 0.3141,
+      "bias": -0.0833,
+      "free_table_acc": 0.9167
+    }
+  },
+  "restaurant_exact_diff_ci95": [
+    -0.095679012345679,
+    -1.1102230246251565e-16,
+    0.10192901234567894
+  ],
+  "speed_fps": {
+    "frozen (s)": 5.7,
+    "baseline (n)": 14.5
+  },
+  "label_status": "AI-draft labels; all labelled data exposed (docs/DATA_EXPOSURE.md); preliminary"
+}

@@ -1,0 +1,595 @@
+frame_idx,time_s,seat_id,visible_state,underlying_occupancy,occlusion,behavior,annotator,verified,notes,updated_at
+0,0.0,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+0,0.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+0,0.0,R_CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude-sonnet-5.5_draft,False,waiters standing inside region,draft
+12,0.5,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+12,0.5,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+12,0.5,R_CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude-sonnet-5.5_draft,False,waiters standing inside region,draft
+21,0.875,R01,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,person passing at top-left,draft
+21,0.875,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+21,0.875,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R01,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,person passing at top-left,draft
+24,1.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+24,1.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+30,1.25,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+30,1.25,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+30,1.25,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,waiter motion blur in front,draft
+30,1.25,R04,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,waiter motion blur in front,draft
+30,1.25,R05,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,waiter motion blur in front,draft
+30,1.25,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+30,1.25,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+30,1.25,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+30,1.25,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+30,1.25,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+30,1.25,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+33,1.375,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+33,1.375,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+33,1.375,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,waiter motion blur in front,draft
+33,1.375,R04,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,waiter motion blur in front,draft
+33,1.375,R05,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,waiter motion blur in front,draft
+33,1.375,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+33,1.375,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+33,1.375,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+33,1.375,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+33,1.375,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+33,1.375,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+36,1.5,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+36,1.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+48,2.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+48,2.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R01,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R02 occupant head overlaps polygon,draft
+60,2.5,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+60,2.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+64,2.6667,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R03,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R07,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+68,2.8333,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R03,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R07,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+72,3.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R03,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R07,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+75,3.125,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+75,3.125,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R03,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R07,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+79,3.2917,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+79,3.2917,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+83,3.4583,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+83,3.4583,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+84,3.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+84,3.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+88,3.6667,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+88,3.6667,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+96,4.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+96,4.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+108,4.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+108,4.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+120,5.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+120,5.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+132,5.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+132,5.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+144,6.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+144,6.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R01,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,person passing at top-left,draft
+147,6.125,R02,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+147,6.125,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+147,6.125,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+147,6.125,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R01,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,person passing at top-left,draft
+150,6.25,R02,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+150,6.25,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+150,6.25,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+150,6.25,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R01,OCCLUDED,EMPTY,partial,passing_in_front,claude-sonnet-5.5_draft,False,person passing at top-left,draft
+153,6.375,R02,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+153,6.375,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+153,6.375,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+153,6.375,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R06,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+156,6.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+156,6.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R06,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+160,6.6667,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+160,6.6667,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+165,6.875,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+165,6.875,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+165,6.875,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+168,7.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+168,7.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+168,7.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+180,7.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+180,7.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+180,7.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+180,7.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+192,8.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+192,8.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+192,8.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+192,8.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+204,8.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+204,8.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+204,8.5,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+204,8.5,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+204,8.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+205,8.5417,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+205,8.5417,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,"coat/bag on bench, no person",draft
+205,8.5417,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+205,8.5417,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+205,8.5417,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+208,8.6667,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R04,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R05,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+208,8.6667,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+208,8.6667,R_CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude-sonnet-5.5_draft,False,person walking through,draft
+208,8.6667,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+212,8.8333,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+212,8.8333,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+212,8.8333,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+212,8.8333,R04,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+212,8.8333,R05,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+212,8.8333,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+212,8.8333,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+212,8.8333,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+212,8.8333,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+212,8.8333,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+212,8.8333,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+216,9.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+216,9.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+216,9.0,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+216,9.0,R04,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+216,9.0,R05,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+216,9.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+216,9.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+216,9.0,R08,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+216,9.0,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+216,9.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+216,9.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+220,9.1667,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+220,9.1667,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+220,9.1667,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+220,9.1667,R04,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+220,9.1667,R05,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+220,9.1667,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+220,9.1667,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+220,9.1667,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+220,9.1667,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+220,9.1667,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+220,9.1667,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+224,9.3333,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+224,9.3333,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+224,9.3333,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+224,9.3333,R04,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+224,9.3333,R05,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+224,9.3333,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+224,9.3333,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+224,9.3333,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+224,9.3333,R09,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+224,9.3333,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+224,9.3333,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+228,9.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+228,9.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+228,9.5,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+228,9.5,R04,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+228,9.5,R05,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+228,9.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+228,9.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+228,9.5,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+228,9.5,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+228,9.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+228,9.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+232,9.6667,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+232,9.6667,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+232,9.6667,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+232,9.6667,R04,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+232,9.6667,R05,UNKNOWN,NA,heavy,none,claude-sonnet-5.5_draft,False,arrival blur; inside sit_down window,draft
+232,9.6667,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+232,9.6667,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+232,9.6667,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+232,9.6667,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+232,9.6667,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+232,9.6667,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+236,9.8333,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+236,9.8333,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+236,9.8333,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+236,9.8333,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+240,10.0,R03,OCCLUDED,OCCUPIED,partial,passing_in_front,claude-sonnet-5.5_draft,False,arriving party blur,draft
+240,10.0,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+240,10.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+240,10.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+248,10.3333,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+248,10.3333,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+248,10.3333,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+252,10.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+252,10.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+252,10.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+255,10.625,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+255,10.625,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+255,10.625,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+264,11.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+264,11.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+264,11.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+276,11.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+276,11.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+276,11.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+288,12.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+288,12.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+288,12.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+300,12.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+300,12.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+300,12.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+312,13.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+312,13.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+312,13.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+324,13.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+324,13.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+324,13.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+336,14.0,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+336,14.0,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+336,14.0,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+348,14.5,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+348,14.5,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+348,14.5,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R01,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R02,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R03 occupant head overlaps polygon,draft
+358,14.9167,R03,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R04,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R05,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R06,EMPTY,EMPTY,none,adjacent_overlap,claude-sonnet-5.5_draft,False,R07 occupant head overlaps polygon,draft
+358,14.9167,R07,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R08,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R09,OCCUPIED,OCCUPIED,none,seated,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R_CTRL_AISLE,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft
+358,14.9167,R_CTRL_STAND,EMPTY,EMPTY,none,none,claude-sonnet-5.5_draft,False,,draft

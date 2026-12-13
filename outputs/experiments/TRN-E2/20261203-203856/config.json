@@ -1,0 +1,15 @@
+{
+  "exp_id": "TRN-E2",
+  "kind": "finetune-pseudolabel-yolo26s",
+  "created": "20261203-203856",
+  "base_weights": "models/pretrained/yolo26s.pt",
+  "imgsz": 640,
+  "epochs": 30,
+  "batch": 8,
+  "freeze": 0,
+  "seed": 42,
+  "labels": "teacher pseudo-labels (yolo26x@1280, conf>=0.5), not human-verified",
+  "device": "0",
+  "smoke": false,
+  "base_sha256_16": "646f8bc3fe0a6568"
+}

@@ -1,0 +1,179 @@
+{
+  "perturbations": {
+    "original": {
+      "seat recall": 0.7731,
+      "seat FPR": 0.0049,
+      "seat F1": 0.87,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7308,
+      "table MAE": 0.3333,
+      "table bias": 0.0128
+    },
+    "dark x0.6": {
+      "seat recall": 0.7773,
+      "seat FPR": 0.0049,
+      "seat F1": 0.8726,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7115,
+      "table MAE": 0.3333,
+      "table bias": 0.0
+    },
+    "bright x1.4": {
+      "seat recall": 0.8361,
+      "seat FPR": 0.0049,
+      "seat F1": 0.9087,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7436,
+      "table MAE": 0.3013,
+      "table bias": -0.0064
+    },
+    "blur sigma 3": {
+      "seat recall": 0.5924,
+      "seat FPR": 0.0,
+      "seat F1": 0.7441,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7115,
+      "table MAE": 0.3462,
+      "table bias": -0.1026
+    },
+    "half resolution": {
+      "seat recall": 0.7647,
+      "seat FPR": 0.0049,
+      "seat F1": 0.8646,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7436,
+      "table MAE": 0.3077,
+      "table bias": 0.0
+    },
+    "JPEG q25": {
+      "seat recall": 0.7521,
+      "seat FPR": 0.0049,
+      "seat F1": 0.8565,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.6538,
+      "table MAE": 0.4038,
+      "table bias": -0.0577
+    }
+  },
+  "sensitivity": {
+    "decision_conf 0.15": {
+      "seat recall": 0.8992,
+      "seat FPR": 0.0196,
+      "seat F1": 0.9386,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.6859,
+      "table MAE": 0.359,
+      "table bias": 0.1026
+    },
+    "decision_conf 0.25": {
+      "seat recall": 0.7731,
+      "seat FPR": 0.0049,
+      "seat F1": 0.87,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7308,
+      "table MAE": 0.3333,
+      "table bias": 0.0128
+    },
+    "decision_conf 0.35": {
+      "seat recall": 0.5168,
+      "seat FPR": 0.0,
+      "seat F1": 0.6814,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7308,
+      "table MAE": 0.3205,
+      "table bias": -0.0641
+    },
+    "decision_conf 0.5": {
+      "seat recall": 0.395,
+      "seat FPR": 0.0,
+      "seat F1": 0.5663,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.6795,
+      "table MAE": 0.3846,
+      "table bias": -0.1923
+    },
+    "max_aspect None": {
+      "seat recall": 0.7773,
+      "seat FPR": 0.0098,
+      "seat F1": 0.8706,
+      "aisle FP": 0.7059,
+      "stand FP": 1.0,
+      "table exact": 0.7372,
+      "table MAE": 0.3205,
+      "table bias": 0.0256
+    },
+    "max_aspect 3.0": {
+      "seat recall": 0.7773,
+      "seat FPR": 0.0049,
+      "seat F1": 0.8726,
+      "aisle FP": 0.1765,
+      "stand FP": 0.0,
+      "table exact": 0.7308,
+      "table MAE": 0.3269,
+      "table bias": 0.0192
+    },
+    "max_aspect 2.4": {
+      "seat recall": 0.7731,
+      "seat FPR": 0.0049,
+      "seat F1": 0.87,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.7308,
+      "table MAE": 0.3333,
+      "table bias": 0.0128
+    },
+    "max_aspect 2.0": {
+      "seat recall": 0.7353,
+      "seat FPR": 0.0049,
+      "seat F1": 0.8454,
+      "aisle FP": 0.0,
+      "stand FP": 0.0,
+      "table exact": 0.6987,
+      "table MAE": 0.3782,
+      "table bias": -0.0577
+    }
+  },
+  "camera_shift": [
+    {
+      "true shift (px)": 0.0,
+      "measured max (px)": 0.4,
+      "warns (>12)": false
+    },
+    {
+      "true shift (px)": 3.4,
+      "measured max (px)": 4.3,
+      "warns (>12)": false
+    },
+    {
+      "true shift (px)": 6.7,
+      "measured max (px)": 6.9,
+      "warns (>12)": false
+    },
+    {
+      "true shift (px)": 13.4,
+      "measured max (px)": 17.1,
+      "warns (>12)": true
+    },
+    {
+      "true shift (px)": 22.4,
+      "measured max (px)": 25.7,
+      "warns (>12)": true
+    },
+    {
+      "true shift (px)": 44.7,
+      "measured max (px)": 55.3,
+      "warns (>12)": true
+    }
+  ],
+  "label_status": "AI-draft labels; exposed data; stress test only"
+}

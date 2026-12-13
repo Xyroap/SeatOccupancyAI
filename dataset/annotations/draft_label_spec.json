@@ -1,0 +1,27 @@
+{
+  "_provenance": "AI-assisted DRAFT labels. Produced by visually reviewing per-seat crop strips of the sampled frames (unique timeline, every 15th frame from 59 to 554). NOT produced by any detector. Every row is written with verified=False and annotator='claude_draft' and must be confirmed or corrected by a human with the Annotator in notebook 01 before final metrics are reported.",
+  "frames": {"start": 59, "stop": 568, "step": 15},
+  "defaults": {
+    "S01": {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "none",    "behavior": "seated"},
+    "S02": {"visible_state": "EMPTY",    "underlying_occupancy": "EMPTY",    "occlusion": "partial", "behavior": "none", "notes": "lower edge under video-player overlay"},
+    "S03": {"visible_state": "EMPTY",    "underlying_occupancy": "EMPTY",    "occlusion": "none",    "behavior": "standing_near", "notes": "waiter stands at right edge"},
+    "S04": {"visible_state": "EMPTY",    "underlying_occupancy": "EMPTY",    "occlusion": "partial", "behavior": "none", "notes": "seat pan hidden by table, backrest visible"},
+    "S05": {"visible_state": "EMPTY",    "underlying_occupancy": "EMPTY",    "occlusion": "partial", "behavior": "adjacent_overlap", "notes": "S01 occupant's head projects over backrest"},
+    "S06": {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "partial", "behavior": "seated", "notes": "seen through chair spindles"},
+    "S07": {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "none",    "behavior": "seated"},
+    "S08": {"visible_state": "EMPTY",    "underlying_occupancy": "EMPTY",    "occlusion": "none",    "behavior": "none"},
+    "S09": {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "partial", "behavior": "seated", "notes": "lower body hidden by chair backs"},
+    "S10": {"visible_state": "EMPTY",    "underlying_occupancy": "EMPTY",    "occlusion": "partial", "behavior": "adjacent_overlap", "notes": "S06 occupant's head projects into polygon"},
+    "M1":  {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "partial", "behavior": "seated", "notes": "waiter's head in front (lower-left)"},
+    "M2":  {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "none",    "behavior": "seated"},
+    "M3":  {"visible_state": "OCCUPIED", "underlying_occupancy": "OCCUPIED", "occlusion": "none",    "behavior": "seated"},
+    "CTRL_AISLE": {"visible_state": "EMPTY", "underlying_occupancy": "EMPTY", "occlusion": "none", "behavior": "none", "notes": "control region (walkway)"},
+    "CTRL_STAND": {"visible_state": "EMPTY", "underlying_occupancy": "EMPTY", "occlusion": "none", "behavior": "standing_near", "notes": "control region; waiter standing"}
+  },
+  "exceptions": [
+    {"seat_id": "M2", "frames": [164], "visible_state": "OCCLUDED", "underlying_occupancy": "OCCUPIED", "occlusion": "heavy", "behavior": "passing_in_front", "notes": "waiter passes in front, occupant fully hidden"},
+    {"seat_id": "M2", "frames": [149, 179], "occlusion": "partial", "behavior": "passing_in_front", "notes": "waiter at polygon edge"},
+    {"seat_id": "M3", "frames": [404, 419, 434, 449, 464, 479, 494, 509, 524], "occlusion": "partial", "behavior": "standing_near", "notes": "standing person overlaps polygon; verify depth order"},
+    {"seat_id": "CTRL_AISLE", "frames": [59, 74, 89, 104, 119, 134, 149, 164, 179, 194, 209, 224, 284, 299, 314, 329, 344, 449, 464, 479], "behavior": "walking_through", "notes": "control region; walker inside"}
+  ]
+}

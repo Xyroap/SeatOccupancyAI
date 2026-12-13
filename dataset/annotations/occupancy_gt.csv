@@ -1,0 +1,511 @@
+frame_idx,time_s,seat_id,visible_state,underlying_occupancy,occlusion,behavior,annotator,verified,notes,updated_at
+59,2.108,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+59,2.108,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+59,2.108,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+59,2.108,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+59,2.108,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+59,2.108,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+59,2.108,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+59,2.108,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+59,2.108,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+59,2.108,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+59,2.108,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+59,2.108,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+59,2.108,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+59,2.108,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+59,2.108,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+74,2.701,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+74,2.701,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+74,2.701,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+74,2.701,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+74,2.701,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+74,2.701,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+74,2.701,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+74,2.701,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+74,2.701,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+74,2.701,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+74,2.701,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+74,2.701,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+74,2.701,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+74,2.701,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+74,2.701,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+89,3.247,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+89,3.247,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+89,3.247,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+89,3.247,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+89,3.247,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+89,3.247,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+89,3.247,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+89,3.247,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+89,3.247,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+89,3.247,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+89,3.247,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+89,3.247,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+89,3.247,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+89,3.247,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+89,3.247,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+104,3.79,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+104,3.79,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+104,3.79,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+104,3.79,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+104,3.79,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+104,3.79,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+104,3.79,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+104,3.79,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+104,3.79,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+104,3.79,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+104,3.79,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+104,3.79,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+104,3.79,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+104,3.79,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+104,3.79,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+119,4.323,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+119,4.323,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+119,4.323,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+119,4.323,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+119,4.323,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+119,4.323,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+119,4.323,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+119,4.323,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+119,4.323,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+119,4.323,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+119,4.323,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+119,4.323,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+119,4.323,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+119,4.323,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+119,4.323,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+134,4.886,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+134,4.886,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+134,4.886,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+134,4.886,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+134,4.886,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+134,4.886,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+134,4.886,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+134,4.886,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+134,4.886,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+134,4.886,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+134,4.886,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+134,4.886,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+134,4.886,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+134,4.886,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+134,4.886,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+149,5.422,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+149,5.422,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+149,5.422,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+149,5.422,M2,OCCUPIED,OCCUPIED,partial,passing_in_front,claude_draft,False,waiter at polygon edge,draft
+149,5.422,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+149,5.422,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+149,5.422,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+149,5.422,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+149,5.422,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+149,5.422,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+149,5.422,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+149,5.422,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+149,5.422,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+149,5.422,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+149,5.422,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+164,5.993,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+164,5.993,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+164,5.993,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+164,5.993,M2,OCCLUDED,OCCUPIED,heavy,passing_in_front,claude_draft,False,"waiter passes in front, occupant fully hidden",draft
+164,5.993,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+164,5.993,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+164,5.993,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+164,5.993,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+164,5.993,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+164,5.993,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+164,5.993,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+164,5.993,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+164,5.993,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+164,5.993,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+164,5.993,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+179,6.531,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+179,6.531,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+179,6.531,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+179,6.531,M2,OCCUPIED,OCCUPIED,partial,passing_in_front,claude_draft,False,waiter at polygon edge,draft
+179,6.531,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+179,6.531,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+179,6.531,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+179,6.531,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+179,6.531,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+179,6.531,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+179,6.531,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+179,6.531,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+179,6.531,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+179,6.531,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+179,6.531,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+194,7.094,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+194,7.094,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+194,7.094,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+194,7.094,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+194,7.094,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+194,7.094,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+194,7.094,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+194,7.094,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+194,7.094,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+194,7.094,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+194,7.094,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+194,7.094,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+194,7.094,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+194,7.094,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+194,7.094,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+209,7.631,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+209,7.631,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+209,7.631,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+209,7.631,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+209,7.631,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+209,7.631,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+209,7.631,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+209,7.631,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+209,7.631,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+209,7.631,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+209,7.631,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+209,7.631,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+209,7.631,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+209,7.631,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+209,7.631,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+224,8.124,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+224,8.124,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+224,8.124,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+224,8.124,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+224,8.124,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+224,8.124,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+224,8.124,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+224,8.124,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+224,8.124,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+224,8.124,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+224,8.124,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+224,8.124,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+224,8.124,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+224,8.124,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+224,8.124,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+239,8.698,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+239,8.698,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+239,8.698,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+239,8.698,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+239,8.698,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+239,8.698,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+239,8.698,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+239,8.698,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+239,8.698,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+239,8.698,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+239,8.698,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+239,8.698,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+239,8.698,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+239,8.698,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+239,8.698,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+254,9.2,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+254,9.2,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+254,9.2,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+254,9.2,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+254,9.2,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+254,9.2,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+254,9.2,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+254,9.2,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+254,9.2,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+254,9.2,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+254,9.2,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+254,9.2,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+254,9.2,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+254,9.2,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+254,9.2,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+269,9.7,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+269,9.7,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+269,9.7,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+269,9.7,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+269,9.7,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+269,9.7,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+269,9.7,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+269,9.7,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+269,9.7,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+269,9.7,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+269,9.7,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+269,9.7,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+269,9.7,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+269,9.7,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+269,9.7,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+284,10.198,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+284,10.198,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+284,10.198,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+284,10.198,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+284,10.198,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+284,10.198,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+284,10.198,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+284,10.198,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+284,10.198,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+284,10.198,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+284,10.198,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+284,10.198,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+284,10.198,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+284,10.198,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+284,10.198,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+299,10.69,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+299,10.69,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+299,10.69,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+299,10.69,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+299,10.69,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+299,10.69,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+299,10.69,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+299,10.69,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+299,10.69,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+299,10.69,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+299,10.69,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+299,10.69,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+299,10.69,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+299,10.69,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+299,10.69,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+314,11.197,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+314,11.197,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+314,11.197,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+314,11.197,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+314,11.197,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+314,11.197,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+314,11.197,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+314,11.197,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+314,11.197,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+314,11.197,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+314,11.197,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+314,11.197,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+314,11.197,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+314,11.197,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+314,11.197,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+329,11.697,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+329,11.697,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+329,11.697,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+329,11.697,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+329,11.697,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+329,11.697,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+329,11.697,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+329,11.697,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+329,11.697,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+329,11.697,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+329,11.697,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+329,11.697,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+329,11.697,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+329,11.697,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+329,11.697,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+344,12.204,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+344,12.204,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+344,12.204,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+344,12.204,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+344,12.204,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+344,12.204,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+344,12.204,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+344,12.204,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+344,12.204,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+344,12.204,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+344,12.204,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+344,12.204,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+344,12.204,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+344,12.204,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+344,12.204,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+359,12.746,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+359,12.746,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+359,12.746,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+359,12.746,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+359,12.746,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+359,12.746,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+359,12.746,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+359,12.746,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+359,12.746,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+359,12.746,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+359,12.746,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+359,12.746,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+359,12.746,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+359,12.746,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+359,12.746,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+374,13.262,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+374,13.262,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+374,13.262,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+374,13.262,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+374,13.262,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+374,13.262,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+374,13.262,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+374,13.262,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+374,13.262,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+374,13.262,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+374,13.262,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+374,13.262,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+374,13.262,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+374,13.262,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+374,13.262,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+389,13.766,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+389,13.766,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+389,13.766,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+389,13.766,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+389,13.766,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+389,13.766,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+389,13.766,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+389,13.766,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+389,13.766,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+389,13.766,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+389,13.766,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+389,13.766,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+389,13.766,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+389,13.766,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+389,13.766,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+404,14.303,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+404,14.303,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+404,14.303,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+404,14.303,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+404,14.303,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+404,14.303,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+404,14.303,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+404,14.303,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+404,14.303,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+404,14.303,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+404,14.303,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+404,14.303,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+404,14.303,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+404,14.303,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+404,14.303,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+419,14.838,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+419,14.838,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+419,14.838,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+419,14.838,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+419,14.838,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+419,14.838,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+419,14.838,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+419,14.838,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+419,14.838,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+419,14.838,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+419,14.838,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+419,14.838,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+419,14.838,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+419,14.838,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+419,14.838,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+434,15.398,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+434,15.398,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+434,15.398,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+434,15.398,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+434,15.398,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+434,15.398,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+434,15.398,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+434,15.398,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+434,15.398,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+434,15.398,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+434,15.398,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+434,15.398,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+434,15.398,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+434,15.398,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+434,15.398,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+449,15.908,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+449,15.908,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+449,15.908,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+449,15.908,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+449,15.908,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+449,15.908,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+449,15.908,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+449,15.908,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+449,15.908,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+449,15.908,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+449,15.908,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+449,15.908,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+449,15.908,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+449,15.908,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+449,15.908,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+464,16.398,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+464,16.398,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+464,16.398,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+464,16.398,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+464,16.398,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+464,16.398,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+464,16.398,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+464,16.398,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+464,16.398,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+464,16.398,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+464,16.398,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+464,16.398,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+464,16.398,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+464,16.398,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+464,16.398,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+479,16.933,CTRL_AISLE,EMPTY,EMPTY,none,walking_through,claude_draft,False,control region; walker inside,draft
+479,16.933,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+479,16.933,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+479,16.933,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+479,16.933,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+479,16.933,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+479,16.933,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+479,16.933,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+479,16.933,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+479,16.933,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+479,16.933,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+479,16.933,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+479,16.933,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+479,16.933,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+479,16.933,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+494,17.435,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+494,17.435,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+494,17.435,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+494,17.435,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+494,17.435,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+494,17.435,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+494,17.435,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+494,17.435,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+494,17.435,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+494,17.435,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+494,17.435,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+494,17.435,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+494,17.435,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+494,17.435,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+494,17.435,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+509,17.94,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+509,17.94,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+509,17.94,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+509,17.94,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+509,17.94,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+509,17.94,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+509,17.94,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+509,17.94,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+509,17.94,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+509,17.94,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+509,17.94,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+509,17.94,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+509,17.94,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+509,17.94,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+509,17.94,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+524,18.501,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+524,18.501,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+524,18.501,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+524,18.501,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+524,18.501,M3,OCCUPIED,OCCUPIED,partial,standing_near,claude_draft,False,standing person overlaps polygon; verify depth order,draft
+524,18.501,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+524,18.501,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+524,18.501,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+524,18.501,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+524,18.501,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+524,18.501,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+524,18.501,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+524,18.501,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+524,18.501,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+524,18.501,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+539,19.039,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+539,19.039,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+539,19.039,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+539,19.039,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+539,19.039,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+539,19.039,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+539,19.039,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+539,19.039,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+539,19.039,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+539,19.039,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+539,19.039,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+539,19.039,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+539,19.039,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+539,19.039,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+539,19.039,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft
+554,19.601,CTRL_AISLE,EMPTY,EMPTY,none,none,claude_draft,False,control region (walkway),draft
+554,19.601,CTRL_STAND,EMPTY,EMPTY,none,standing_near,claude_draft,False,control region; waiter standing,draft
+554,19.601,M1,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,waiter's head in front (lower-left),draft
+554,19.601,M2,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+554,19.601,M3,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+554,19.601,S01,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+554,19.601,S02,EMPTY,EMPTY,partial,none,claude_draft,False,lower edge under video-player overlay,draft
+554,19.601,S03,EMPTY,EMPTY,none,standing_near,claude_draft,False,waiter stands at right edge,draft
+554,19.601,S04,EMPTY,EMPTY,partial,none,claude_draft,False,"seat pan hidden by table, backrest visible",draft
+554,19.601,S05,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S01 occupant's head projects over backrest,draft
+554,19.601,S06,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,seen through chair spindles,draft
+554,19.601,S07,OCCUPIED,OCCUPIED,none,seated,claude_draft,False,,draft
+554,19.601,S08,EMPTY,EMPTY,none,none,claude_draft,False,,draft
+554,19.601,S09,OCCUPIED,OCCUPIED,partial,seated,claude_draft,False,lower body hidden by chair backs,draft
+554,19.601,S10,EMPTY,EMPTY,partial,adjacent_overlap,claude_draft,False,S06 occupant's head projects into polygon,draft

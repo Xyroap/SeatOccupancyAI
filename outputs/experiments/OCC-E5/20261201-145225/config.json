@@ -1,0 +1,28 @@
+{
+  "exp_id": "OCC-E5",
+  "kind": "seat-evidence",
+  "created": "20261201-145225",
+  "conf": 0.25,
+  "taus": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "features": [
+    "hip_dist_min",
+    "ios_max",
+    "iob_max",
+    "iou_max",
+    "conf_best",
+    "log_size_ratio",
+    "n_overlap",
+    "assigned"
+  ],
+  "tau_selection": "pilot-train rows only",
+  "classifier": "StandardScaler+LogisticRegression(C=0.5), pilot-train only"
+}

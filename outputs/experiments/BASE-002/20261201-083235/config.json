@@ -1,0 +1,16 @@
+{
+  "exp_id": "BASE-002",
+  "kind": "pretrained-inference-cross-scene",
+  "created": "20261201-083235",
+  "weights": "models/pretrained/yolo26n.pt",
+  "imgsz": 640,
+  "nms_iou": 0.5,
+  "decision_conf": 0.25,
+  "raw_conf_floor": 0.05,
+  "classes": [
+    0
+  ],
+  "device": "cpu",
+  "scene": "mixkit_restaurant_4385",
+  "note": "settings copied from BASE-001, no tuning"
+}

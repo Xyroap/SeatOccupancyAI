@@ -1,0 +1,42 @@
+{
+ "video": "dataset/videos/mixkit_restaurant_4385_720p.mp4",
+ "frames": 359,
+ "duration_pts_s": 14.916667,
+ "frame_size": [
+  1280,
+  720
+ ],
+ "pipeline_status": "provisional",
+ "config": {
+  "status": "provisional",
+  "detector": {
+   "weights": "models/pretrained/yolo26n.pt",
+   "imgsz": 640,
+   "nms_iou": 0.5,
+   "decision_conf": 0.25,
+   "person_class_id": 0
+  },
+  "counting": {
+   "hip_frac": 0.65,
+   "confirm_s": 0.5,
+   "release_s": 2.0
+  },
+  "camera_check": {
+   "max_shift_px": 12
+  }
+ },
+ "max_camera_shift_px": 0.44308565057422056,
+ "camera_moved": false,
+ "final_counts": {
+  "T1": 0,
+  "T2": 0,
+  "T3": 2,
+  "T4": 3
+ },
+ "peak_counts": {
+  "T1": 0,
+  "T2": 2,
+  "T3": 2,
+  "T4": 3
+ }
+}

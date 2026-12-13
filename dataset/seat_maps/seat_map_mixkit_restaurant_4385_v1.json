@@ -1,0 +1,276 @@
+{
+ "meta": {
+  "video": "dataset/videos/mixkit_restaurant_4385_720p.mp4",
+  "frame_size": [
+   1280,
+   720
+  ],
+  "drafted_on_frame": 0,
+  "status": "DRAFT - needs human validation",
+  "table_id_status": "DRAFT: T1 only left seat defined; T2={R02,R06}; T3={R03,R07}; T4 (one long table, human-confirmed)={R04,R05,R08,R09}."
+ },
+ "seats": {
+  "R01": {
+   "poly": [
+    [
+     667,
+     216
+    ],
+    [
+     743,
+     216
+    ],
+    [
+     747,
+     264
+    ],
+    [
+     663,
+     264
+    ]
+   ],
+   "type": "seat",
+   "zone": "midground",
+   "note": "left bistro chair #1 (top to bottom)",
+   "table_id": "T1"
+  },
+  "R02": {
+   "poly": [
+    [
+     667,
+     311
+    ],
+    [
+     743,
+     311
+    ],
+    [
+     747,
+     359
+    ],
+    [
+     663,
+     359
+    ]
+   ],
+   "type": "seat",
+   "zone": "midground",
+   "note": "left bistro chair #2 (top to bottom)",
+   "table_id": "T2"
+  },
+  "R03": {
+   "poly": [
+    [
+     664,
+     416
+    ],
+    [
+     740,
+     416
+    ],
+    [
+     744,
+     464
+    ],
+    [
+     660,
+     464
+    ]
+   ],
+   "type": "seat",
+   "zone": "foreground",
+   "note": "left bistro chair #3 (top to bottom)",
+   "table_id": "T3"
+  },
+  "R04": {
+   "poly": [
+    [
+     657,
+     516
+    ],
+    [
+     733,
+     516
+    ],
+    [
+     737,
+     564
+    ],
+    [
+     653,
+     564
+    ]
+   ],
+   "type": "seat",
+   "zone": "foreground",
+   "note": "left bistro chair #4 (top to bottom)",
+   "table_id": "T4"
+  },
+  "R05": {
+   "poly": [
+    [
+     652,
+     616
+    ],
+    [
+     728,
+     616
+    ],
+    [
+     732,
+     664
+    ],
+    [
+     648,
+     664
+    ]
+   ],
+   "type": "seat",
+   "zone": "foreground",
+   "note": "left bistro chair #5 (top to bottom)",
+   "table_id": "T4"
+  },
+  "R06": {
+   "poly": [
+    [
+     840,
+     319
+    ],
+    [
+     940,
+     319
+    ],
+    [
+     946,
+     371
+    ],
+    [
+     834,
+     371
+    ]
+   ],
+   "type": "seat",
+   "zone": "midground",
+   "note": "banquette position #1 (top to bottom)",
+   "table_id": "T2"
+  },
+  "R07": {
+   "poly": [
+    [
+     880,
+     414
+    ],
+    [
+     980,
+     414
+    ],
+    [
+     986,
+     466
+    ],
+    [
+     874,
+     466
+    ]
+   ],
+   "type": "seat",
+   "zone": "foreground",
+   "note": "banquette position #2 (top to bottom)",
+   "table_id": "T3"
+  },
+  "R08": {
+   "poly": [
+    [
+     900,
+     504
+    ],
+    [
+     1000,
+     504
+    ],
+    [
+     1006,
+     556
+    ],
+    [
+     894,
+     556
+    ]
+   ],
+   "type": "seat",
+   "zone": "foreground",
+   "note": "banquette position #3 (top to bottom)",
+   "table_id": "T4"
+  },
+  "R09": {
+   "poly": [
+    [
+     910,
+     594
+    ],
+    [
+     1010,
+     594
+    ],
+    [
+     1016,
+     646
+    ],
+    [
+     904,
+     646
+    ]
+   ],
+   "type": "seat",
+   "zone": "foreground",
+   "note": "banquette position #4 (top to bottom)",
+   "table_id": "T4"
+  },
+  "R_CTRL_AISLE": {
+   "poly": [
+    [
+     560,
+     330
+    ],
+    [
+     650,
+     330
+    ],
+    [
+     630,
+     560
+    ],
+    [
+     530,
+     560
+    ]
+   ],
+   "type": "control",
+   "zone": "midground",
+   "note": "open floor left of chairs; GT always EMPTY"
+  },
+  "R_CTRL_STAND": {
+   "poly": [
+    [
+     520,
+     160
+    ],
+    [
+     620,
+     160
+    ],
+    [
+     620,
+     290
+    ],
+    [
+     520,
+     290
+    ]
+   ],
+   "type": "control",
+   "zone": "background",
+   "note": "standing area near bar where waiter/patrons stand; GT always EMPTY"
+  }
+ }
+}

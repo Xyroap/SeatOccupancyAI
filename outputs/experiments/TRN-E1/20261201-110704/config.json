@@ -1,0 +1,17 @@
+{
+  "exp_id": "TRN-E1",
+  "kind": "finetune-pseudolabel",
+  "created": "20261201-110704",
+  "base_weights": "models/pretrained/yolo26n.pt",
+  "base_sha256_16": "9b09cc8bf347f0fc",
+  "data": "dataset/yolo_pseudo/data.yaml",
+  "imgsz": 640,
+  "epochs": 12,
+  "batch": 8,
+  "freeze": 10,
+  "seed": 42,
+  "device": "cpu",
+  "workers": 0,
+  "labels": "teacher pseudo-labels (yolo26x@1280, conf>=0.5), not human-verified",
+  "train_sources": "pilot unique-train range + office; val: pilot val range; restaurant never used"
+}

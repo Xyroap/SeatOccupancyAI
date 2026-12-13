@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "video": "dataset/videos/mixkit_restaurant_4385_720p.mp4",
+  "frame_size": [
+   1280,
+   720
+  ],
+  "status": "DRAFT - zones by eye; human check 2026-12-02: T1,T2,T3 correct as single tables, T4+T5 are ONE long table (merged into T4). Still needs final validation.",
+  "note": "T1 right-hand banquette seat has no seat label in the draft GT; people hips of both sides of a row are intended to fall inside the same zone."
+ },
+ "tables": {
+  "T1": {
+   "poly": [
+    [
+     660,
+     195
+    ],
+    [
+     905,
+     195
+    ],
+    [
+     915,
+     300
+    ],
+    [
+     655,
+     300
+    ]
+   ]
+  },
+  "T2": {
+   "poly": [
+    [
+     655,
+     300
+    ],
+    [
+     915,
+     300
+    ],
+    [
+     960,
+     395
+    ],
+    [
+     650,
+     395
+    ]
+   ]
+  },
+  "T3": {
+   "poly": [
+    [
+     650,
+     395
+    ],
+    [
+     960,
+     395
+    ],
+    [
+     985,
+     495
+    ],
+    [
+     645,
+     495
+    ]
+   ]
+  },
+  "T4": {
+   "poly": [
+    [
+     645,
+     495
+    ],
+    [
+     985,
+     495
+    ],
+    [
+     1020,
+     705
+    ],
+    [
+     635,
+     705
+    ]
+   ]
+  }
+ }
+}

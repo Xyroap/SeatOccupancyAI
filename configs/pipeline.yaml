@@ -1,0 +1,19 @@
+# FROZEN pipeline v1 for Phase 7-9 (final project). Written after Step A of docs/PHASE7_PROTOCOL.md; do not edit after this point.
+# Step A (dev rows, pilot GT frames <= 434, seat rule R4): n F1 0.815 / s F1 0.875; CPU speed n ~15 fps, s ~5.0-6.5 fps -> rule picks YOLO26s (speed is borderline).
+status: FROZEN
+detector:
+  weights: models/pretrained/yolo26s.pt
+  imgsz: 640
+  nms_iou: 0.5
+  decision_conf: 0.25
+  person_class_id: 0
+counting:
+  hip_frac: 0.65
+  confirm_s: 0.5
+  release_s: 2.0
+  max_aspect: 2.4
+  require_still: false
+  dwell_s: 1.0
+  max_move_h: 0.25
+camera_check:
+  max_shift_px: 12

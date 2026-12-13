@@ -1,0 +1,67 @@
+# SeatOccupancyAI — single source of truth for paths and global settings.
+# All notebooks and the app read this file; do not hardcode these values in cells.
+
+project:
+  name: SeatOccupancyAI
+  seed: 42
+
+video:
+  path: dataset/videos/test_image_3.mp4
+  # Filled/verified by notebooks/01_Dataset_Audit.ipynb -> configs/video_audit.json
+  audit_file: configs/video_audit.json
+
+seat_map:
+  path: dataset/seat_maps/seat_map_v1.json
+
+annotation:
+  occupancy_csv: dataset/annotations/occupancy_gt.csv
+  # Ground-truth sampling interval on the unique timeline (frames).
+  sample_step: 15
+
+splits:
+  file: configs/splits.json
+  # Fractions of the UNIQUE timeline (duplicated loop segments are mapped to
+  # the split of the original content they replay).
+  train: 0.60
+  val: 0.15
+  test: 0.25
+  # Frames discarded at every split boundary to reduce temporal leakage.
+  gap_frames: 15
+
+detection:
+  person_class_id: 0
+  device: cpu
+
+# ---- Multi-scene registry --------------------------------------------------
+# The legacy single-video keys above describe the pilot scene and stay valid.
+# Each scene has its own video, audit, seat map and annotations.
+# role:
+#   temporal_split : split by time inside the scene (pilot; see splits.file)
+#   heldout_test   : whole scene is test-only. Never used for training, tuning or
+#                    threshold selection -> the only leakage-free cross-scene estimate.
+#   detector_only  : no seat-level GT; may only be used as extra images for the
+#                    person detector (and then must not be used in any test).
+scenes:
+  pilot_test_image_3:
+    role: temporal_split
+    video: dataset/videos/test_image_3.mp4
+    audit: configs/video_audit.json
+    seat_map: dataset/seat_maps/seat_map_v1.json
+    annotations: dataset/annotations/occupancy_gt.csv
+    time_lapse: false
+  mixkit_restaurant_4385:
+    role: heldout_test
+    video: dataset/videos/mixkit_restaurant_4385_720p.mp4
+    audit: configs/video_audit_mixkit_restaurant_4385.json
+    seat_map: dataset/seat_maps/seat_map_mixkit_restaurant_4385_v1.json
+    annotations: dataset/annotations/occupancy_gt_mixkit_restaurant_4385.csv
+    time_lapse: true      # no real-time delay metrics on this scene
+  mixkit_office_914:
+    role: detector_only   # camera moves (parallax); no seat map yet
+    video: dataset/videos/mixkit_office_914_720p.mp4
+    audit: configs/video_audit_mixkit_office_914.json
+    seat_map: null
+    annotations: null
+    time_lapse: uncertain
+scene_splits:
+  file: configs/scene_splits.json

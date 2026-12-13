@@ -1,0 +1,60 @@
+{
+ "video": "/home/claude/SeatOccupancyAI_final/dataset/videos/mixkit_restaurant_4385_720p.mp4",
+ "frames": 359,
+ "duration_pts_s": 14.916667,
+ "frame_size": [
+  1280,
+  720
+ ],
+ "pipeline_status": "FROZEN",
+ "config": {
+  "status": "FROZEN",
+  "detector": {
+   "weights": "models/pretrained/yolo26s.pt",
+   "imgsz": 640,
+   "nms_iou": 0.5,
+   "decision_conf": 0.25,
+   "person_class_id": 0
+  },
+  "counting": {
+   "hip_frac": 0.65,
+   "confirm_s": 0.5,
+   "release_s": 2.0,
+   "max_aspect": 2.4,
+   "require_still": false,
+   "dwell_s": 1.0,
+   "max_move_h": 0.25
+  },
+  "camera_check": {
+   "max_shift_px": 12
+  }
+ },
+ "max_camera_shift_px": 0.44308565057422056,
+ "camera_moved": false,
+ "final_counts": {
+  "T1": 0,
+  "T2": 1,
+  "T3": 2,
+  "T4": 4
+ },
+ "peak_counts": {
+  "T1": 0,
+  "T2": 2,
+  "T3": 2,
+  "T4": 4
+ },
+ "capacity": {
+  "T1": 2,
+  "T2": 2,
+  "T3": 2,
+  "T4": 4
+ },
+ "total_seats": 10,
+ "free_seats_last_frame": {
+  "T1": 2,
+  "T2": 1,
+  "T3": 0,
+  "T4": 0
+ },
+ "total_free_seats_last_frame": 3
+}

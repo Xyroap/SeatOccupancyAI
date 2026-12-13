@@ -1,0 +1,11 @@
+{
+  "exp_id": "TRN-E1-eval",
+  "kind": "eval-finetuned-vs-base",
+  "created": "20261201-111936",
+  "finetuned": "/home/claude/SeatOccupancyAI/outputs/experiments/TRN-E1/20261201-110704/best.pt",
+  "ft_sha256_16": "f6d2882271990ab4",
+  "base": "models/pretrained/yolo26n.pt",
+  "decision_conf": 0.25,
+  "imgsz": 640,
+  "nms_iou": 0.5
+}

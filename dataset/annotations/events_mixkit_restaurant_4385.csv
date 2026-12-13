@@ -1,0 +1,17 @@
+seat_id,event,frame_start,frame_end,time_start_s,time_end_s,confidence,notes
+R03,leave,60,75,2.5,3.125,high,beige-sweater woman leaves; chair visible empty at f75
+R07,leave,60,75,2.5,3.125,medium,bald man leaves (ghost at f75)
+R03,sit_down,75,90,3.125,3.75,medium,bearded man seated by f90
+R07,sit_down,75,90,3.125,3.75,medium,woman in light jacket seated by f90
+R02,leave,144,156,6.0,6.5,medium,"dark-haired woman rises, gone by f156"
+R06,leave,150,165,6.25,6.875,low,striped-shirt man gone by f165; low confidence
+R04,sit_down,212,236,8.833,9.833,medium,striped-sweater man seated by f240
+R05,sit_down,212,236,8.833,9.833,medium,red-patterned woman seated by f240
+R08,sit_down,210,225,8.75,9.375,low,dark-clothed man; heavy blur
+R09,sit_down,210,240,8.75,10.0,low,dark-clothed man; low light
+R_CTRL_STAND,stand_near,0,15,0.0,0.625,high,two standing men inside region
+R01,walk_past,21,24,0.875,1.0,medium,waiter at top-left
+R_CTRL_AISLE,walk_past,30,34,1.25,1.417,medium,waiter motion blur
+R03,occluded_start,30,34,1.25,1.417,medium,waiter in front of R03-R05 (R03/R04/R05 occluded_end ~f36)
+R_CTRL_AISLE,walk_past,147,153,6.125,6.375,medium,two people pass at top-left
+R_CTRL_AISLE,walk_past,204,208,8.5,8.667,medium,walkers in front of left chairs

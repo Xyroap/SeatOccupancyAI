@@ -1,0 +1,11 @@
+{
+  "exp_id": "OCC-E7",
+  "kind": "table-zone-count-pilot",
+  "created": "20261202-135928",
+  "zones": "dataset/seat_maps/table_zones_mixkit_restaurant_4385_v1.json (draft)",
+  "confirm_s": 0.5,
+  "release_s": 2.0,
+  "conf": 0.25,
+  "hip_frac": 0.65,
+  "detector": "yolo26n@640"
+}

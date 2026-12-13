@@ -1,0 +1,7 @@
+{
+  "exp_id": "FINAL-E2",
+  "kind": "phase8-robustness",
+  "created": "20261211-190734",
+  "frozen_config_sha16": "dfa379d7d2a4a9d3",
+  "scope": "robustness, no re-tuning"
+}
